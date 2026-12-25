@@ -663,7 +663,7 @@ class _GeneralState extends State<_General> {
       ));
     }
 
-    if (!bind.isDisableAccount()) {
+    if (false) {
       children.add(_OptionCheckBox(
         context,
         'note-at-conn-end-tip',
